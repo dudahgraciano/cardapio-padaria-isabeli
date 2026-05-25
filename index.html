@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Padaria Isabeli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="topo">
+    <div class="logo">
+      <div class="logo-text">
+        <span class="logo-name">🥐 Padaria Isabeli</span>
+        <span class="logo-tagline">desde 2020</span>
+      </div>
+    </div>
+
+    <nav class="menu">
+      <a href="#home" class="ativo">Home</a>
+      <a href="#cafe">Café da Manhã</a>
+      <a href="#paes">Pães</a>
+      <a href="#festa">Bolos Festa</a>
+      <a href="#simples">Bolos Simples</a>
+      <a href="#doces">Doces</a>
+      <a href="#roscas">Roscas</a>
+      <a href="#localizacao">Localização</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Feito com carinho, todos os dias</p>
+      <h1>Onde cada mordida<br><em>tem gostinho de casa</em></h1>
+      <p class="hero-sub">Pães fresquinhos, doces irresistíveis e aquele café perfeito para começar o seu dia com o pé direito.</p>
+      <div class="hero-actions">
+        <a href="#cafe" class="btn-primary">Ver Cardápio</a>
+        <div class="hero-badge">
+          <span class="badge-icon">⭐</span>
+          <span>Mais de 6 anos<br>de tradição</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="logoPadaria-removebg-preview.png" alt="Padaria Isabeli — cardápio">
+      <div class="hero-img-badge">
+        <strong>Aberto agora</strong>
+        <span>Seg–Sáb: 5h30 às 19h30</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTAQUES -->
+  <section class="destaques">
+    <div class="destaque-item">
+      <span class="destaque-icon">🌾</span>
+      <strong>Ingredientes frescos</strong>
+      <span>Feitos todo dia</span>
+    </div>
+    <div class="destaque-item">
+      <span class="destaque-icon">🏠</span>
+      <strong>Receitas caseiras</strong>
+      <span>Tradição de família</span>
+    </div>
+    <div class="destaque-item">
+      <span class="destaque-icon">💛</span>
+      <strong>Feito com amor</strong>
+      <span>Sabor de verdade</span>
+    </div>
+    <div class="destaque-item">
+      <span class="destaque-icon">🎂</span>
+      <strong>Bolos sob encomenda</strong>
+      <span>Qualquer sabor</span>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO -->
+  <main class="cardapio">
+
+    <!-- CAFÉ DA MANHÃ -->
+    <section class="categoria" id="cafe">
+      <div class="categoria-header">
+        <div class="categoria-num">01</div>
+        <div>
+          <h2>Café da Manhã</h2>
+          <p class="categoria-desc">Comece o dia do jeito certo</p>
+        </div>
+      </div>
+      <div class="itens-grid">
+        <div class="item"><span>Pão com margarina</span><strong>R$ 5,00</strong></div>
+        <div class="item"><span>Pão na chapa com margarina</span><strong>R$ 6,50</strong></div>
+        <div class="item"><span>Pão com ovo</span><strong>R$ 8,50</strong></div>
+        <div class="item"><span>Misto quente</span><strong>R$ 14,00</strong></div>
+        <div class="item"><span>Queijo quente</span><strong>R$ 12,00</strong></div>
+
+        <p class="subtitulo">Bebidas</p>
+
+        <div class="item"><span>Pingado</span><strong>R$ 6,50</strong></div>
+        <div class="item"><span>Leite com Nescau</span><strong>R$ 8,50</strong></div>
+        <div class="item"><span>Cappuccino</span><strong>R$ 10,00</strong></div>
+        <div class="item"><span>Café expresso</span><strong>R$ 4,00</strong></div>
+        <div class="item"><span>Café coado</span><strong>R$ 3,00</strong></div>
+      </div>
+    </section>
+
+    <!-- PÃES E SALGADOS -->
+    <section class="categoria" id="paes">
+      <div class="categoria-header">
+        <div class="categoria-num">02</div>
+        <div>
+          <h2>Pães e Salgados</h2>
+          <p class="categoria-desc">Fresquinhos saindo do forno</p>
+        </div>
+      </div>
+      <div class="itens-grid">
+        <div class="item"><span>Pão Caseiro</span><strong>R$ 14,00</strong></div>
+        <div class="item"><span>Pão de Forma Pequeno</span><strong>R$ 6,00</strong></div>
+        <div class="item"><span>Pão Tigre</span><strong>R$ 7,50</strong></div>
+        <div class="item"><span>Pão Leite</span><strong>R$ 7,00</strong></div>
+        <div class="item"><span>Pão Sovado</span><strong>R$ 11,00</strong></div>
+        <div class="item"><span>Pão Francês (kg)</span><strong>R$ 14,99</strong></div>
+        <div class="item"><span>Pão de Queijo</span><strong>R$ 1,00</strong></div>
+        <div class="item"><span>Folheados</span><strong>R$ 13,00</strong></div>
+      </div>
+    </section>
+
+    <!-- BOLOS DE FESTA -->
+    <section class="categoria" id="festa">
+      <div class="categoria-header">
+        <div class="categoria-num">03</div>
+        <div>
+          <h2>Bolos de Festa</h2>
+          <p class="categoria-desc">Para tornar o seu momento especial</p>
+        </div>
+      </div>
+      <div class="preco-kilo">
+        <span class="preco-kilo-valor">R$ 75,00</span>
+        <span class="preco-kilo-label">por quilo — qualquer sabor</span>
+      </div>
+      <div class="sabores-grid">
+        <div class="sabor-card">🍫 Ninho com Nutella</div>
+        <div class="sabor-card">🥥 Prestígio</div>
+        <div class="sabor-card">🍬 Sonho de Valsa</div>
+        <div class="sabor-card">🍓 Pistache com frutas vermelhas</div>
+        <div class="sabor-card">🍓 Ninho com morango</div>
+        <div class="sabor-card">🍒 Floresta Negra</div>
+        <div class="sabor-card">🍫 Brigadeiro</div>
+        <div class="sabor-card">🥥 Beijinho</div>
+        <div class="sabor-card">🍋 Mousse de limão</div>
+        <div class="sabor-card">🥜 Paçoca</div>
+      </div>
+    </section>
+
+    <!-- BOLOS SIMPLES -->
+    <section class="categoria" id="simples">
+      <div class="categoria-header">
+        <div class="categoria-num">04</div>
+        <div>
+          <h2>Bolos Simples</h2>
+          <p class="categoria-desc">Clássicos que nunca saem de moda</p>
+        </div>
+      </div>
+      <div class="itens-grid">
+        <div class="item"><span>Laranja</span><strong>R$ 16,50</strong></div>
+        <div class="item"><span>Chocolate</span><strong>R$ 16,50</strong></div>
+        <div class="item"><span>Limão</span><strong>R$ 22,00</strong></div>
+        <div class="item"><span>Milho</span><strong>R$ 20,00</strong></div>
+        <div class="item"><span>Brownie</span><strong>R$ 144,00</strong></div>
+      </div>
+    </section>
+
+    <!-- DOCES -->
+    <section class="categoria" id="doces">
+      <div class="categoria-header">
+        <div class="categoria-num">05</div>
+        <div>
+          <h2>Doces</h2>
+          <p class="categoria-desc">Para adoçar o seu dia</p>
+        </div>
+      </div>
+      <div class="itens-grid">
+        <div class="item"><span>Pudim Pequeno</span><strong>R$ 20,00</strong></div>
+        <div class="item"><span>Cookie Simples</span><strong>R$ 6,50</strong></div>
+        <div class="item"><span>Donuts</span><strong>R$ 2,00</strong></div>
+        <div class="item"><span>Pão de Mel</span><strong>R$ 60,00/kg</strong></div>
+      </div>
+    </section>
+
+    <!-- ROSCAS -->
+    <section class="categoria" id="roscas">
+      <div class="categoria-header">
+        <div class="categoria-num">06</div>
+        <div>
+          <h2>Roscas</h2>
+          <p class="categoria-desc">Fofas e irresistíveis</p>
+        </div>
+      </div>
+      <div class="itens-grid">
+        <div class="item"><span>Rosca Pequena Creme</span><strong>R$ 6,50</strong></div>
+        <div class="item"><span>Rosca Média Creme</span><strong>R$ 12,00</strong></div>
+        <div class="item"><span>Rosca Chocolate Recheada</span><strong>R$ 25,00</strong></div>
+        <div class="item"><span>Sonho de Creme</span><strong>R$ 8,00</strong></div>
+      </div>
+    </section>
+
+  </main>
+
+  
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">
+        <span>🫖Padaria Isabeli</span>
+    </div>
+    <p>Feito com carinho todos os dias 💗</p>
+    <div class="footer-horarios">
+      <div class="footer-horario-bloco">
+        <strong>Segunda a Sábado</strong>
+        <span>5h30 às 19h30</span>
+      </div>
+      <div class="footer-horario-sep"></div>
+      <div class="footer-horario-bloco">
+        <strong>Domingo</strong>
+        <span>6h às 12h30</span>
+      </div>
+      <div class="footer-horario-sep"></div>
+      <div class="footer-horario-bloco">
+        <strong>Entregas (Seg–Sáb)</strong>
+        <span>8h30–12h · 13h30–17h30</span>
+      </div>
+    </div>
+    <p class="footer-copy">© 2020 Padaria Isabeli. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- LOCALIZAÇÃO -->
+  <section class="localizacao" id="localizacao">
+    <div class="localizacao-content">
+      <div class="localizacao-info">
+        <p class="localizacao-tag">📍 Onde estamos</p>
+        <h2>Venha nos visitar</h2>
+        <p>
+          Padaria Isabeli<br>
+          Espirito Santo do Pinhal — SP
+        </p>
+        <a
+          href="https://maps.app.goo.gl/ZrzyZ9E3CEAvK22M9"
+          target="_blank"
+          class="btn-mapa"
+        >
+          Como chegar
+        </a>
+      </div>
+      <div class="mapa">
+        <iframe
+          src="https://www.google.com/maps?q=Padaria+Isabeli+Campinas&output=embed"
+          width="100%"
+          height="320"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>3
+  <script src="script.js"></script>
+</body>
+</html>
